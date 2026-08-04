@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Th'ya Beauté — Institut de beauté à Bègles</title>
+<meta name="description" content="Th'ya Beauté, institut de beauté à Bègles. Soins du visage, manucure, massages bien-être et maquillage dans un cadre chaleureux et raffiné. Prenez rendez-vous.">
+<meta name="theme-color" content="#8C5A3D">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Th'ya Beauté — Institut de beauté à Bègles">
+<meta property="og:description" content="Soins du visage, manucure, massages bien-être et maquillage à Bègles, dans un cadre raffiné.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Th'ya Beauté",
+  "image": "assets/img/hero.jpg",
+  "telephone": "+33556851234",
+  "email": "contact@thya-beaute.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenue Jean Jaurès",
+    "addressLocality": "Bègles",
+    "postalCode": "33130",
+    "addressCountry": "FR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00" }
+  ],
+  "priceRange": "€€"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a href="#hero" class="logo">Th'ya <span>Beauté</span></a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#prestations">Prestations</a>
+      <a href="#produits">Produits</a>
+      <a href="#institut">L'institut</a>
+      <a href="#avis">Avis</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+33556851234" class="header-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>05 56 85 12 34</span>
+      </a>
+      <a href="#contact" class="btn btn-primary btn-sm">Prendre rendez-vous</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img src="assets/img/hero.jpg" alt="Intérieur épuré et chaleureux de l'institut Th'ya Beauté, lumière naturelle et tons neutres" width="1600" height="2000" fetchpriority="high">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <p class="eyebrow reveal">Institut de beauté à Bègles</p>
+      <h1 class="reveal">Votre éclat,<br>sublimé avec soin</h1>
+      <p class="hero-lead reveal">Soins du visage, du corps et des mains dans un cadre raffiné, pensé pour votre bien-être. Chez Th'ya Beauté, chaque rendez-vous est un instant rien qu'à vous.</p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary btn-lg">Prendre rendez-vous</a>
+        <a href="#prestations" class="btn btn-ghost btn-lg">Découvrir nos soins</a>
+      </div>
+    </div>
+    <a href="#atouts" class="hero-scroll" aria-label="Défiler vers le bas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ATOUTS / TRUST BAR -->
+  <section class="atouts" id="atouts">
+    <div class="container atouts-grid">
+      <div class="atout reveal">
+        <span class="atout-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.5L18 9l-4.1 1.5L12 15l-1.9-4.5L6 9l4.1-1.5L12 3z"/><path d="M5 17l.8 1.9L8 19.5l-2.2.6L5 22l-.8-1.9L2 19.5l2.2-.6L5 17z"/><path d="M19 17l.8 1.9 2.2.6-2.2.6L19 22l-.8-1.9L16 19.5l2.2-.6L19 17z"/></svg>
+        </span>
+        <h3>Expertise &amp; savoir-faire</h3>
+        <p>Une esthéticienne diplômée, formée aux techniques les plus récentes du soin.</p>
+      </div>
+      <div class="atout reveal">
+        <span class="atout-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13H2a10 10 0 0 0 10 10z"/><path d="M11 4a7 7 0 0 1 7 7v9a10 10 0 0 1-10-10V4z"/></svg>
+        </span>
+        <h3>Produits professionnels</h3>
+        <p>Des marques reconnues et des formules soucieuses de votre peau.</p>
+      </div>
+      <div class="atout reveal">
+        <span class="atout-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </span>
+        <h3>Hygiène &amp; bien-être</h3>
+        <p>Un protocole d'hygiène strict et une cabine pensée pour la détente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESTATIONS -->
+  <section class="prestations" id="prestations">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nos prestations</p>
+        <h2>Des soins pensés pour vous</h2>
+        <p class="section-lead">Chaque prestation est personnalisée selon votre peau, vos envies et votre rythme de vie.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-media">
+            <img src="assets/img/soin-visage.jpg" alt="Soin du visage réalisé avec douceur à l'institut Th'ya Beauté" width="800" height="1000" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Soins du visage</h3>
+            <p>Nettoyage profond, hydratation, soins anti-âge et éclat, adaptés à chaque type de peau.</p>
+            <div class="service-meta">
+              <span>Dès 45&nbsp;€</span>
+              <span class="dot">·</span>
+              <span>45–60 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-media">
+            <img src="assets/img/manucure.jpg" alt="Manucure soignée aux tons nude à l'institut Th'ya Beauté" width="800" height="1000" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Manucure &amp; beauté des mains</h3>
+            <p>Pose vernis semi-permanent, soin des cuticules, nail art sur demande.</p>
+            <div class="service-meta">
+              <span>Dès 30&nbsp;€</span>
+              <span class="dot">·</span>
+              <span>45 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-media">
+            <img src="assets/img/massage.jpg" alt="Massage bien-être relaxant dans une cabine feutrée" width="800" height="1000" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Massages bien-être</h3>
+            <p>Relaxant, californien ou ciblé dos et nuque, pour relâcher toutes les tensions.</p>
+            <div class="service-meta">
+              <span>Dès 55&nbsp;€</span>
+              <span class="dot">·</span>
+              <span>60 min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-media">
+            <img src="assets/img/maquillage.jpg" alt="Produits et pinceaux de maquillage disposés avec soin" width="800" height="1000" loading="lazy">
+          </div>
+          <div class="service-body">
+            <h3>Maquillage &amp; regard</h3>
+            <p>Maquillage jour ou soirée, teinture de cils et sourcils, restructuration du regard.</p>
+            <div class="service-meta">
+              <span>Dès 25&nbsp;€</span>
+              <span class="dot">·</span>
+              <span>30–45 min</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <ul class="service-chips reveal">
+        <li>Épilation cire douce</li>
+        <li>Soin du corps</li>
+        <li>Sourcils &amp; cils</li>
+        <li>Rituel duo</li>
+        <li>Soin homme</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PRODUITS -->
+  <section class="produits" id="produits">
+    <div class="container produits-grid">
+      <div class="produits-media reveal">
+        <img src="assets/img/produits.jpg" alt="Sélection de produits de soin professionnels utilisés à l'institut" width="800" height="1000" loading="lazy">
+      </div>
+      <div class="produits-content reveal">
+        <p class="eyebrow">Nos produits</p>
+        <h2>Une sélection exigeante, pour votre peau</h2>
+        <p>Nous travaillons avec des gammes professionnelles reconnues pour l'efficacité et la tolérance de leurs formules. Chaque soin est complété par des conseils personnalisés et une routine à poursuivre chez vous.</p>
+        <ul class="check-list">
+          <li>Formules dermatologiquement testées</li>
+          <li>Gammes visage, corps &amp; capillaires</li>
+          <li>Conseils personnalisés après chaque soin</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Demander conseil</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTITUT -->
+  <section class="institut" id="institut">
+    <div class="container institut-grid">
+      <div class="institut-content reveal">
+        <p class="eyebrow">L'institut</p>
+        <h2>Une bulle de douceur au cœur de Bègles</h2>
+        <p>Th'ya Beauté vous accueille dans un espace pensé pour la détente : lumière naturelle, matières chaleureuses et attention portée à chaque détail. Ici, le temps ralentit le temps d'un soin.</p>
+        <p>Notre priorité&nbsp;: vous offrir un moment sur mesure, dans une ambiance intimiste et bienveillante.</p>
+      </div>
+      <div class="institut-media reveal">
+        <img src="assets/img/interieur.jpg" alt="Espace d'accueil minimaliste de l'institut Th'ya Beauté à Bègles" width="800" height="1000" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="avis" id="avis">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Avis clients</p>
+        <h2>Ce qu'elles en disent</h2>
+      </div>
+
+      <div class="avis-track reveal">
+        <article class="avis-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« Un accueil chaleureux et un soin du visage incroyable, ma peau n'a jamais été aussi douce. Je recommande les yeux fermés. »</p>
+          <div class="avis-author">
+            <span class="avatar">S</span>
+            <div>
+              <strong>Sophie M.</strong>
+              <span>Cliente depuis 2023</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="avis-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« Le cadre est superbe, très apaisant. La manucure tient parfaitement et le résultat est toujours impeccable. »</p>
+          <div class="avis-author">
+            <span class="avatar">L</span>
+            <div>
+              <strong>Léa D.</strong>
+              <span>Cliente régulière</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="avis-card">
+          <div class="stars" aria-label="Note 4,8 sur 5">★★★★★</div>
+          <p>« Le massage bien-être m'a fait un bien fou après une semaine chargée. Une vraie parenthèse, je reviendrai vite ! »</p>
+          <div class="avis-author">
+            <span class="avatar">C</span>
+            <div>
+              <strong>Camille R.</strong>
+              <span>Cliente depuis 2024</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="avis-card">
+          <div class="stars" aria-label="Note 5 sur 5">★★★★★</div>
+          <p>« Conseils personnalisés, écoute attentive et résultats au rendez-vous. Th'ya Beauté est devenu mon institut de confiance. »</p>
+          <div class="avis-author">
+            <span class="avatar">A</span>
+            <div>
+              <strong>Amandine P.</strong>
+              <span>Cliente depuis 2022</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORAIRES + ACCES -->
+  <section class="horaires" id="horaires">
+    <div class="container horaires-grid">
+      <div class="horaires-content reveal">
+        <p class="eyebrow">Horaires &amp; accès</p>
+        <h2>Venez nous rencontrer</h2>
+
+        <table class="hours-table">
+          <tbody>
+            <tr><th>Lundi</th><td>Fermé</td></tr>
+            <tr><th>Mardi – Vendredi</th><td>9h30 – 19h00</td></tr>
+            <tr><th>Samedi</th><td>9h00 – 18h00</td></tr>
+            <tr><th>Dimanche</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+
+        <div class="contact-infos">
+          <a href="https://maps.google.com/?q=Avenue+Jean+Jaurès,+33130+Bègles" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Avenue Jean Jaurès, 33130 Bègles</span>
+          </a>
+          <a href="tel:+33556851234">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>05 56 85 12 34</span>
+          </a>
+          <a href="mailto:contact@thya-beaute.fr">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            <span>contact@thya-beaute.fr</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="horaires-map reveal">
+        <iframe
+          title="Carte de localisation de Th'ya Beauté à Bègles"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-0.5720%2C44.8040%2C-0.5120%2C44.8320&layer=mapnik&marker=44.8163%2C-0.5420"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-intro reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Réservez votre moment</h2>
+        <p>Une question, une envie de soin sur mesure&nbsp;? Écrivez-nous et nous revenons vers vous sous 24h ouvrées.</p>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Nom &amp; prénom</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+            <span class="field-error" id="phone-error"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="service">Prestation souhaitée</label>
+            <select id="service" name="service">
+              <option value="">Sélectionner…</option>
+              <option>Soins du visage</option>
+              <option>Manucure &amp; beauté des mains</option>
+              <option>Massage bien-être</option>
+              <option>Maquillage &amp; regard</option>
+              <option>Autre / je ne sais pas encore</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Vos disponibilités, vos envies…"></textarea>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="consent" name="consent" required>
+          <span>J'accepte que mes informations soient utilisées pour me recontacter au sujet de ma demande.</span>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-lg" id="submit-btn">
+          <span class="btn-label">Envoyer ma demande</span>
+        </button>
+
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="logo">Th'ya <span>Beauté</span></a>
+      <p>Institut de beauté à Bègles — soins du visage, du corps et des mains dans un cadre chaleureux.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#prestations">Prestations</a>
+      <a href="#produits">Produits</a>
+      <a href="#avis">Avis</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Horaires</h4>
+      <p>Mar – Ven : 9h30 – 19h00</p>
+      <p>Samedi : 9h00 – 18h00</p>
+      <p>Lundi &amp; dimanche : fermé</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Coordonnées</h4>
+      <p>Avenue Jean Jaurès<br>33130 Bègles</p>
+      <p><a href="tel:+33556851234">05 56 85 12 34</a></p>
+      <p><a href="mailto:contact@thya-beaute.fr">contact@thya-beaute.fr</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© <span id="year"></span> Th'ya Beauté — Bègles. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+33556851234" class="btn btn-outline">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Appeler
+  </a>
+  <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
